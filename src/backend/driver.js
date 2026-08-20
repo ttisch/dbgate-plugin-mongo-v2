@@ -182,7 +182,7 @@ const driver = {
     // saveScriptToDatabase({ conid: connection._id, database: name }, `db.createCollection('${newCollection}')`);
   },
   async stream(dbhan, sql, options) {
-    fs.appendFileSync('/Users/thomas/Downloads/out.txt', 'stream: ' + dbhan + sql);
+    //fs.appendFileSync('/Users/thomas/Downloads/out.txt', 'stream: ' + dbhan + sql);
     let func;
     try {
       func = eval(`(db,ObjectId) => ${sql}`);
@@ -372,7 +372,7 @@ const driver = {
     }));
   },
   async readCollection(dbhan, options) {
-    fs.appendFileSync('/Users/thomas/Downloads/out.txt', 'readCollection: ' + dbhan + '\n' + JSON.stringify(options));
+    //fs.appendFileSync('/Users/thomas/Downloads/out.txt', 'readCollection: ' + dbhan + '\n' + JSON.stringify(options));
     try {
       const mongoCondition = convertToMongoCondition(options.condition);
 
